@@ -4,7 +4,7 @@ An academic CSE-331L project at North South University using an Arduino UNO, DHT
 
 ## Project report
 
-[Read the reformatted project report](Project_Report.pdf)
+[Read the project report](Project_Report.pdf)
 
 ## Hardware and tools
 
